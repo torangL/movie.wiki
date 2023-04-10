@@ -1,1 +1,1 @@
-![와이어프레임](https://user-images.githubusercontent.com/91545626/230826209-c12705f8-ff2a-485e-b996-0a31725e9f9d.png)
+![와이어프레임](https://user-images.githubusercontent.com/91545626/230826274-87cf5e11-1d49-43b6-adc7-08fc1a25bfac.png)
